@@ -1,20 +1,22 @@
-<h1>SOC Alert Automation w/ Splunk & n8n</h1>
-
- ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
+<h1>SOC AI Automation Lab w/ Splunk & n8n</h1>
 
 <h2>Description</h2>
-Project consists of a simple PowerShell script that walks the user through "zeroing out" (wiping) any drives that are connected to the system. The utility allows you to select the target disk and choose the number of passes that are performed. The PowerShell script will configure a diskpart script file based on the user's selections and then launch Diskpart to perform the disk sanitization.
+Project consists of setting up a Splunk server to act as a SIEM environment monitoring a base Windows 10 virtual machine and an n8n server on an Ubuntu machine that allows us to set up an alert automation workflow for our lab. The n8n server leverages the power of webhooks and OpenAI to convey information to any analysts in a Discord/Slack chatroom through a bot I've set up on each platform. These bots act as "assistants" and regurgitate the information along with what the event ID suggests the issue is, further details of the issue, along with remediation steps (if applicable) to resolve the issue.
 <br />
 
 
-<h2>Languages and Utilities Used</h2>
+<h2>Utilities Used</h2>
 
 - <b>PowerShell</b> 
-- <b>Diskpart</b>
+- <b>Splunk</b>
+- <b>n8n</b>
+- <b>OpenAI</b>
+- <b>Discord/Slack/Any communication platform with a developer portal and n8n compatibility</b>
 
 <h2>Environments Used </h2>
 
-- <b>Windows 10</b> (21H2)
+- <b>Windows 10/11</b>
+- <b>Ubuntu Server 24.04.3 LTS</b>
 
 <h2>Program walk-through:</h2>
 
